@@ -1,7 +1,7 @@
 {
   "upstream": "zihe114514/MuoniumPlayer-multiversion",
-  "sha": "f4fb9e00abc61bf840852985a3d28c53029a95a9",
-  "built_at": "2026-12-01T09:14:40Z",
+  "sha": "d29e49efa8c5d8318992f49638fa3ce395d4bb51",
+  "built_at": "2026-12-02T15:57:47Z",
   "jars": [
     {
       "name": "MuoniumPlayer-1.20.1-fabric-2.7.1.jar",
