@@ -1,63 +1,63 @@
 {
   "upstream": "zihe114514/MuoniumPlayer-multiversion",
-  "sha": "53991cf95d491a8cc4185424e7a4ce6e02e60859",
-  "built_at": "2026-12-09T04:33:35Z",
+  "sha": "9068ce7c052a09e5563a2272ff79704e9d5d5c6c",
+  "built_at": "2026-12-10T08:45:01Z",
   "jars": [
     {
-      "name": "MuoniumPlayer-1.20.1-fabric-2.7.4.jar",
-      "size": 24721286
+      "name": "MuoniumPlayer-1.20.1-fabric-2.7.5.jar",
+      "size": 24810366
     },
     {
-      "name": "MuoniumPlayer-1.20.1-forge-2.7.4.jar",
-      "size": 21458538
+      "name": "MuoniumPlayer-1.20.1-forge-2.7.5.jar",
+      "size": 21546511
     },
     {
-      "name": "MuoniumPlayer-1.21.1-fabric-2.7.4.jar",
-      "size": 24697509
+      "name": "MuoniumPlayer-1.21.1-fabric-2.7.5.jar",
+      "size": 24786665
     },
     {
-      "name": "MuoniumPlayer-1.21.1-neoforge-2.7.4.jar",
-      "size": 21415458
+      "name": "MuoniumPlayer-1.21.1-neoforge-2.7.5.jar",
+      "size": 21503522
     },
     {
-      "name": "MuoniumPlayer-1.21.10-fabric-2.7.4.jar",
-      "size": 24703901
+      "name": "MuoniumPlayer-1.21.10-fabric-2.7.5.jar",
+      "size": 24793054
     },
     {
-      "name": "MuoniumPlayer-1.21.10-neoforge-2.7.4.jar",
-      "size": 21421490
+      "name": "MuoniumPlayer-1.21.10-neoforge-2.7.5.jar",
+      "size": 21509555
     },
     {
-      "name": "MuoniumPlayer-1.21.11-fabric-2.7.4.jar",
-      "size": 24827320
+      "name": "MuoniumPlayer-1.21.11-fabric-2.7.5.jar",
+      "size": 24916473
     },
     {
-      "name": "MuoniumPlayer-1.21.11-neoforge-2.7.4.jar",
-      "size": 21421013
+      "name": "MuoniumPlayer-1.21.11-neoforge-2.7.5.jar",
+      "size": 21509079
     },
     {
-      "name": "MuoniumPlayer-26.1.2-fabric-2.7.4.jar",
-      "size": 24786865
+      "name": "MuoniumPlayer-26.1.2-fabric-2.7.5.jar",
+      "size": 24877824
     },
     {
-      "name": "MuoniumPlayer-26.1.2-neoforge-2.7.4.jar",
-      "size": 21444911
+      "name": "MuoniumPlayer-26.1.2-neoforge-2.7.5.jar",
+      "size": 21535309
     },
     {
-      "name": "MuoniumPlayer-26.2-fabric-2.7.4.jar",
-      "size": 24788037
+      "name": "MuoniumPlayer-26.2-fabric-2.7.5.jar",
+      "size": 24878996
     },
     {
-      "name": "MuoniumPlayer-26.2-neoforge-2.7.4.jar",
-      "size": 21446042
+      "name": "MuoniumPlayer-26.2-neoforge-2.7.5.jar",
+      "size": 21536440
     },
     {
-      "name": "MuoniumPlayer-26.3-fabric-2.7.4.jar",
-      "size": 24791172
+      "name": "MuoniumPlayer-26.3-fabric-2.7.5.jar",
+      "size": 24882130
     },
     {
-      "name": "MuoniumPlayer-26.3-neoforge-2.7.4.jar",
-      "size": 21448159
+      "name": "MuoniumPlayer-26.3-neoforge-2.7.5.jar",
+      "size": 21538557
     }
   ]
 }
