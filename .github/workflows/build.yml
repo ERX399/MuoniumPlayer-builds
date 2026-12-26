@@ -133,6 +133,42 @@ jobs:
           distribution: temurin
           java-version: ${{ matrix.java }}
 
+      - name: 交叉编译 DX12 原生库
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends \
+            g++-mingw-w64-x86-64 ninja-build
+          JNI_ROOT="$RUNNER_TEMP/jni-win64"
+          mkdir -p "$JNI_ROOT/include/win32"
+          cp "$JAVA_HOME/include/jni.h" "$JNI_ROOT/include/jni.h"
+          cat > "$JNI_ROOT/include/win32/jni_md.h" <<'EOF'
+          #ifndef _JAVASOFT_JNI_MD_H_
+          #define _JAVASOFT_JNI_MD_H_
+          #define JNIEXPORT __declspec(dllexport)
+          #define JNIIMPORT __declspec(dllimport)
+          #define JNICALL __stdcall
+          typedef long jint;
+          typedef __int64 jlong;
+          typedef signed char jbyte;
+          #endif
+          EOF
+          cat > "$RUNNER_TEMP/mingw-toolchain.cmake" <<'EOF'
+          set(CMAKE_SYSTEM_NAME Windows)
+          set(CMAKE_SYSTEM_PROCESSOR x86_64)
+          set(CMAKE_CXX_COMPILER x86_64-w64-mingw32-g++)
+          set(CMAKE_RC_COMPILER x86_64-w64-mingw32-windres)
+          set(CMAKE_FIND_ROOT_PATH_MODE_PROGRAM NEVER)
+          set(CMAKE_FIND_ROOT_PATH_MODE_LIBRARY ONLY)
+          set(CMAKE_FIND_ROOT_PATH_MODE_INCLUDE ONLY)
+          EOF
+          JAVA_HOME="$JNI_ROOT" cmake -S upstream/native/d3d12 \
+            -B upstream/native/d3d12/build \
+            -G Ninja \
+            -DCMAKE_BUILD_TYPE=Release \
+            -DCMAKE_TOOLCHAIN_FILE="$RUNNER_TEMP/mingw-toolchain.cmake"
+          cmake --build upstream/native/d3d12/build
+          ls -l upstream/native/d3d12/build/muonium_d3d12.dll
+
       - name: 缓存 Gradle
         uses: actions/cache@v6
         with:
